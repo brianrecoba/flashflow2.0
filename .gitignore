@@ -1,0 +1,12 @@
+# Dependências
+server/node_modules/
+
+# Banco de dados local SQLite
+server/prisma/*.db
+server/prisma/*.db-journal
+
+# Prisma Client autogerado
+server/src/generated/
+
+# Variáveis de ambiente
+server/.env

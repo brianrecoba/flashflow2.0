@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "rootDirs": ["./src"],
+    "target": "es2020",
+    "module": "node16",
+    "moduleResolution": "node16",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "types": ["node"],
+    "ignoreDeprecations": "6.0"
+    
+  },
+  "exclude": ["prisma.config.ts"]
+}
