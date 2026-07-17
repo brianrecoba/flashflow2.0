@@ -1,12 +1,22 @@
-# Dependências
-server/node_modules/
 
-# Banco de dados local SQLite
-server/prisma/*.db
-server/prisma/*.db-journal
+**/node_modules/
+node_modules/
 
-# Prisma Client autogerado
-server/src/generated/
+/server/prisma/dev.db
+/server/prisma/dev.db-journal
+**/src/generated/prisma/
+**/generated/
+*.db
+*.db-journal
 
-# Variáveis de ambiente
-server/.env
+**/dist/
+**/build/
+
+.env
+.env.local
+**/ .env
+
+.DS_Store
+Thumbs.db
+.vscode/
+
